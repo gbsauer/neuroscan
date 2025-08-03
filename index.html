@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroScan AI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="NeuroScan Logo" />
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servico">Serviço</a>
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#login">Login</a>
+      <button id="toggle-mode">Modo Escuro</button>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>NeuroScan AI</h1>
+    <p><em>Diagnóstico Inteligente, Vidas Preservadas.</em></p>
+    <p>IA para diagnóstico rápido e preciso de doenças neurológicas como Alzheimer e Parkinson.</p>
+  </div>
+
+  <section id="sobre">
+    <h2>Quem Somos</h2>
+    <div class="card">
+      <p>Startup biomédica com foco em IA aplicada à saúde. Transformamos exames em diagnósticos em segundos.</p>
+    </div>
+  </section>
+
+  <section id="servico">
+    <h2>Nosso Serviço</h2>
+    <div class="card">
+      <ul>
+        <li>Análise automatizada de exames</li>
+        <li>Diagnóstico por IA</li>
+        <li>Relatório médico digital</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="diagnostico">
+    <h2>Simulador de Diagnóstico</h2>
+    <div class="card">
+      <p>Descreva os sintomas ou selecione os arquivos do exame (simulação):</p>
+      <textarea id="input-sintomas" placeholder="Ex: paciente com dificuldade de memória..." rows="4"></textarea>
+      <button onclick="simularDiagnostico()">Simular Diagnóstico</button>
+      <div id="resultado-diagnostico"></div>
+    </div>
+  </section>
+
+  <section id="login" class="login-page">
+    <h2>Acesso ao Sistema</h2>
+    <div class="login-box">
+      <input type="text" placeholder="Usuário ou Email">
+      <input type="password" placeholder="Senha">
+      <button>Entrar</button>
+      <p>Não tem conta? <a href="#">Cadastre-se</a></p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 NeuroScan AI
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
